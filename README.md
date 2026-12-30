@@ -13,6 +13,8 @@ projetos que não recebem specs, ADRs nem arquivos de harness. O fluxo está em
 Precisa do `jq` (macOS: `brew install jq`). Sem ele, o plugin bloqueia toda leitura de arquivo e todo comando
 de terminal.
 
+### Claude Code
+
 ```bash
 claude plugin marketplace add PothpothBR/bdev_harness
 ```
@@ -27,6 +29,21 @@ de dentro do projeto:
 ```bash
 claude plugin disable dev@bdev -s local
 ```
+
+Para começar, abra uma sessão nova e digite `/dev:0-learn`.
+
+### Codex
+
+```bash
+codex plugin marketplace add PothpothBR/bdev_harness
+```
+
+```bash
+codex plugin add dev@bdev
+```
+
+Abra uma sessão nova, digite `/hooks` e aprove os dois scripts do plugin; sem isso, eles não rodam. Para começar,
+digite `$dev:0-learn`. No Codex, as skills são chamadas com `$`: onde estiver `/dev:1-spec`, use `$dev:1-spec`.
 
 ## Atualizar
 
