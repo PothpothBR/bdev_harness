@@ -1,0 +1,13 @@
+{
+  "name": "bdev",
+  "owner": {
+    "name": "Bruno Dalagnol"
+  },
+  "plugins": [
+    {
+      "name": "dev",
+      "source": "./plugins/dev",
+      "description": "Harness do fluxo /dev:1-spec a /dev:4-review: uma pasta por atividade em ~/.session_context e nada no repositório do projeto."
+    }
+  ]
+}

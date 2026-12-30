@@ -1,0 +1,26 @@
+{
+  "description": "dev harness: opening instructions at session start, and the block on .env files, keys and skipped git hooks.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/abertura.sh"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Read|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/bloqueio.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

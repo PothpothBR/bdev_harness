@@ -1,0 +1,8 @@
+{
+  "name": "dev",
+  "version": "0.1.0",
+  "description": "Harness do fluxo /dev:1-spec a /dev:4-review: uma pasta por atividade em ~/.session_context e nada no repositório do projeto.",
+  "author": {
+    "name": "Bruno Dalagnol"
+  }
+}
